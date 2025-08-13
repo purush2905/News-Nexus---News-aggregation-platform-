@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News Nexus</title>
+
+    <!--font awesome-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!--Google font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!---css style-->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+
+    <div>
+      <nav style="background-color: #e3f2fd;  font-size: 20px; font-weight: bold;" class="navbar navbar-expand-xl navbar-light ">
+          <div class="container-fluid ">
+            <a class="navbar-brand" href="#">
+              <img src="https://res.cloudinary.com/dq28frts8/image/upload/v1713282392/wkddt07koejfn5rqghce.png" class="logo">
+            </a>
+            <div  class="collapse navbar-collapse " id="navbarNavAltMarkup">
+              <div class="navbar-nav ">
+                <a class="nav-link active ml-1" style ="color:#000000;" id="navItem1" href="#" onclick="displayEverything()">Home</a>
+                <a class="nav-link active ml-1" style ="color:#000000;" href="#" onclick="displayTopHeadlines()" id="navItem2">Trending</a>
+                <div class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle ml-1" href="#" id="categoriesDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="color:#0c1215;">
+                    Categories
+                  </a>
+                  <div class="dropdown-menu" aria-labelledby="categoriesDropdown">
+                    <a id="businessItem" class="dropdown-item" href="#">Business</a>
+                    <a id="entertainmentItem" class="dropdown-item" href="#">Entertainment</a>
+                    <a id="generalItem" class="dropdown-item" href="#">General</a>
+                    <a id="healthItem" class="dropdown-item" href="#">Health</a>
+                    <a id="scienceItem" class="dropdown-item" href="#">Science</a>
+                    <a id="sportsItem" class="dropdown-item" href="#">Sports</a>
+                    <a id="technologyItem" class="dropdown-item" href="#">Technology</a>
+                </div>
+                
+                </div>
+                <a class="nav-link active ml-1" style ="color:#0a1013;" href="#" id="navItem4">About Us</a>
+                <a class="nav-link active ml-1" style ="color:#0c1215;" href="#" id="navItem4">Contact Us</a>
+              </div>
+              <div class="ml-auto">
+                  <form id="searchForm" class="d-flex" role="search">
+                      <input id="searchInput" class="form-control me-2" type="search" placeholder="Search for Articles" aria-label="Search">
+                      <button class="btn btn-outline-success ml-1" type="submit">Search</button>
+                  </form>
+              </div>
+            </div>
+          </div>
+        </nav>
+      
+  </div>
+  <div class="spinner-container">
+    <div class="spinner"></div>
+</div>  
+    <!-- main  -->
+
+    <div class="container-fluid">
+      <main>
+        
+      </main>  
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
